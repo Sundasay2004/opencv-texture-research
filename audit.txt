@@ -1,0 +1,26 @@
+Independent coordinates and hits match 10208 decisions. Max score error 8.044159579867483e-05
+Verified all listed mask outcomes 30624
+carpet area 89 mean hit, lower center [0.10885, 0.10885] flip counts [16, 16] always miss [69, 69] AUC 0.40587
+offset range [7, 12]
+carpet colour 89 mean hit, lower center [0.58567, 0.58848] flip counts [9, 9] always miss [32, 32] AUC 0.66871
+offset range [50, 54]
+grid area 57 mean hit, lower center [0.50439, 0.50439] flip counts [13, 13] always miss [24, 24] AUC 0.75564
+offset range [27, 31]
+grid colour 57 mean hit, lower center [0.15789, 0.15789] flip counts [0, 0] always miss [48, 48] AUC 0.60709
+offset range [9, 9]
+leather area 92 mean hit, lower center [0.6712, 0.67595] flip counts [19, 17] always miss [23, 23] AUC 0.8586
+offset range [57, 65]
+leather colour 92 mean hit, lower center [0.88043, 0.87568] flip counts [2, 3] always miss [10, 10] AUC 0.99641
+offset range [80, 82]
+carpet alternative 95% bootstrap [36.59 58.64]
+grid alternative 95% bootstrap [-49.67 -19.19]
+leather alternative 95% bootstrap [ 9.31 32.47]
+brightness by gain gain      1.00  1.25  1.50  1.75  2.00
+category                              
+carpet      53    52    49    52    53
+grid         9     9    14    18    18
+leather     82    83    84    83    82
+points 17226 rerun matched
+colour 6699 rerun matched
+control 5104 rerun matched
+brightness 1595 rerun matched
