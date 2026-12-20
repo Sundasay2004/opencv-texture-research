@@ -3,16 +3,19 @@
 <title>Does a three-pixel crop shift change where OpenCV finds a defect?</title>
 <meta name="citation_title" content="Does a three-pixel crop shift change where OpenCV finds a defect?">
 <meta name="citation_author" content="Sundas Malik">
+<meta name="citation_doi" content="10.5281/zenodo.25446668">
+<link rel="canonical" href="https://sundasay2004.github.io/opencv-texture-research/">
 <meta name="citation_publication_date" content="2026/12/20">
 <meta name="citation_pdf_url" content="https://sundasay2004.github.io/opencv-texture-research/OpenCV-Texture-Study.pdf">
 <meta name="description" content="An OpenCV study of crop position and defect localization across 319 MVTec AD images.">
-<style>body{max-width:850px;margin:3rem auto;padding:0 1.5rem;font:18px/1.55 Georgia,serif;color:#111;background:white}h1{line-height:1.15}a{color:#b00000}header{border-bottom:1px solid;padding-bottom:1rem}footer{border-top:1px solid;margin-top:2rem;padding:1rem 0}</style></head>
+<style>body{max-width:850px;margin:3rem auto;padding:0 1.5rem;font:18px/1.55 Georgia,serif;color:#000;background:white}h1{line-height:1.15}a{color:#b00000}header{border-bottom:1px solid;padding-bottom:1rem}footer{border-top:1px solid;margin-top:2rem;padding:1rem 0}</style></head>
 <body><header><p>Computer Vision · Texture Inspection</p></header><main><article>
 <h1>Does a three-pixel crop shift change where OpenCV finds a defect?</h1>
 <p>Sundas Malik</p><p>Independent Researcher · 20 December 2026</p>
 <h2>Abstract</h2>
 <p>A camera inspection tool can miss a defect consistently. We tested whether changing the starting pixel of a crop altered a simple detector’s best guess. Among 238 defective photographs, the point selected by local contrast switched between a hit and a miss in 48 images. A global color score switched in only 11. Yet on grid material the color method missed 48 of 57 defects at every offset. The case for checking both stability and correctness is strongest where a method appears perfectly stable.</p>
 <p><a href="OpenCV-Texture-Study.pdf">Read the full research report (PDF)</a></p>
+<p>Published on Zenodo. <a href="https://doi.org/10.5281/zenodo.25446668">DOI 10.5281/zenodo.25446668</a></p>
 <h2>Methods and verification</h2>
 <p>The study used 319 MVTec AD test images. The accompanying code includes scoring methods, saved predictions and computational checks. Sundas Malik developed the concept, ran the notebook and manually verified the computations. AI assisted with code development, initial analysis, formatting and error checking. External replication remains open.</p>
 <p><a href="https://github.com/Sundasay2004/opencv-texture-research">Reproducibility repository</a></p>
