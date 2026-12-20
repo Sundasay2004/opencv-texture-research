@@ -12,7 +12,7 @@ The source images are subject to MVTec AD's CC BY-NC-SA 4.0 license. Check the d
 
 ## AI assistance
 
-AI assisted with literature search, experiment design, code, execution, analysis and writing. The computational checks used the same data and AI-assisted workflow. External replication remains open.
+Sundas Malik developed the concept, ran the notebook and manually verified the computations. AI assisted with code development, initial analysis, formatting and error checking. External replication remains open.
 
 ## Citation
 
